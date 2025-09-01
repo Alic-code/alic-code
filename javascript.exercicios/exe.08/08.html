@@ -1,0 +1,22 @@
+<meta charset="UTF-8">
+<script>
+//html.08 - calcule distancia percorrida em km/h (km_final - km_inicial)
+// combustivel gasto em litros (combustivel_inicial - combustivel_final)
+//desempenho em km / litro
+
+km_inicial = Number(window.prompt('informe a quilometragem inicial do carro?'));
+combustivel_inicial = Number(window.prompt('informe a quantidade de combustivel inicial?'));
+
+km_final = Number(window.prompt('informe a quilometragem no final da prova?'));
+combustivel_final = Number(window.prompt('informe a quantidade de combustivel restante?'));
+
+distancia_p = km_final - km_inicial;
+combustivel_g = combustivel_inicial - combustivel_final;
+demsempenho = distancia_p / combustivel_g;
+
+document.write('Total de Km/h percorridos no percurso: ' + distancia_p + '<br>');
+document.write('Combustivel gasto por litro: ' + combustivel_g + '<br>');
+document.write('Desempenho em km/h por litro: ' + demsempenho + 'km/h');
+
+
+</script>

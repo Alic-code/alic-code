@@ -1,0 +1,21 @@
+<meta charset="UTF-8">
+<script>
+//09.html - minutos convertidos em valor por periodo
+//periodo 1 = 0.155645, periodo 2 = 0,245645, periodo 3 = 0,354656.
+//solicitar numero de minutos e fazer vezes o periodo
+
+minutos_p1 = (window.prompt('informe o numero de minutos utilizados no periodo 1: (00h ás 7h59) '));
+minutos_p2 = (window.prompt('informe numero de minutos utilizados no periodo 2: (08h ás 15h59) '));  
+minutos_p3 = (window.prompt('informe numero de minutos utilizados no periodo 3: (16h ás 23h59) '));
+
+p1 = minutos_p1 * 0.155645;
+p2 = minutos_p2 * 0.245645;
+p3 = minutos_p3 * 0.354656;
+total = p1 + p2 + p3;
+
+document.write('O valor a pagar referente as ligações no periodo 1 é R$' + p1 + '<br>');
+document.write('O valor a pagar referente as ligações no periodo 2 é R$' + p2 + '<br>');
+document.write('O valor a pagar referente as ligações no periodo 3 é R$' + p3 + '<br>');
+document.write('Total a pagar R$ ' + total);
+
+</script>
